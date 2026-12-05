@@ -18,7 +18,7 @@
             .hash = "serial-0.0.1-PoeRzD66AACCQUHzsIssi6bOcEtnQFPebT6WLvno0I_p",
         },
         .p2devsuite = .{
-            .url = "git+https://github.com/der-teufel-programming/p2-devsuite?ref=zig-0.17#179db19ade5e33114e976582077032449833908b",
+            .url = "git+https://github.com/ikskuh/p2-devsuite.git#4ff2a6d900c58c8e74c924b25fc0c3702f5e4f96",
             .hash = "p2_devsuite-0.0.0-JopzWOBkAACbxhyMhxe1fNr9oMpi8TDB00ucczWXBXYh",
             .lazy = true,
         },
